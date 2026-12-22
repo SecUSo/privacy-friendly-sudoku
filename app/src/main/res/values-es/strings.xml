@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="about_affiliation">En colaboración con</string>
-    <string name="about_author">Autor:</string>
+    <string name="about_author">Autores:</string>
     <string name="about_qqwing">Está Aplicación utiliza una versión modificada de QQWing v1.3.4</string>
     <string name="average_time">Tiempo promedio:</string>
     <string name="cancel">Cancelar</string>
@@ -13,7 +13,7 @@
     <string name="generating">Generando nuevo nivel en segundo plano…</string>
     <string name="help_delete">Borrar</string>
     <string name="help_delete_summary">Borrar el campo seleccionado</string>
-    <string name="help_do">Rehacer</string>
+    <string name="help_do">Botón Rehacer</string>
     <string name="help_do_summary">Rehacer la acción pasada</string>
     <string name="help_hint">Consejo</string>
     <string name="help_hint_summary">Revelar el campo seleccionado\nAtención: Si se utiliza, el juego actual no va a valer como mejor tiempo.</string>
@@ -24,7 +24,7 @@
     <string name="help_notes_summary">Cambia, si los números se muestran como notas o valores en el campo</string>
     <string name="help_permissions">Permisos</string>
     <string name="help_permissions_summary">Privacy Friendly Sudoku no utiliza permisos.</string>
-    <string name="help_undo">Deshacer</string>
+    <string name="help_undo">Botón Deshacer</string>
     <string name="help_undo_summary">Deshacer la acción pasada</string>
     <string name="hint_confirmation">Está seguro que quiere utilizar este consejo? Si lo utiliza no sera posible mejorar su tiempo personal.</string>
     <string name="hint_confirmation_confirm">Usar</string>
@@ -72,18 +72,18 @@
     <string name="pref_timer_reset_summary">El tiempo se resetea tambien, cuando el tablero se resetea.</string>
     <string name="version_number">Versión:</string>
     <string name="about_author_contributors">y colaboradores.</string>
-    <string name="okay">Ok</string>
+    <string name="okay">Aceptar</string>
     <string name="pref_keep_screen_on">Mantener la pantalla encendida</string>
     <string name="pref_keep_screen_on_summary">No apagar la pantalla mientras se juega</string>
     <!-- ### Tutorial ###-->
-    <string name="slide1_heading">Willommen!</string>
+    <string name="slide1_heading">¡Te damos la bienvenida!</string>
     <string name="slide1_text">Willommen zu Privacy Friendly Sudoku!</string>
     <string name="slide2_heading">Modo de juego</string>
     <string name="slide2_text">Deslice o aprete el boton de la flecha a la izquierda o a la derecha para cambiar el modo de juego.</string>
     <string name="slide3_heading">Dificultad /</string>
     <string name="slide3_text">Presione o deslice para comenzar a cambiar la dificultad.</string>
-    <string name="next">Próximo</string>
-    <string name="skip">Omitir</string>
+    <string name="next">Siguiente</string>
+    <string name="skip">Saltar</string>
     <string name="menu_tutorial">Tutorial</string>
     <string name="menu_share">Compartir tablero</string>
     <string name="create_game">Crear partida</string>
